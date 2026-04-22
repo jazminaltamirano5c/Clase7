@@ -1,0 +1,109 @@
+//clase 1
+class Personaje():
+    real= False
+
+    def __init__(self,especie,magico,edad):
+        self.especie=especie
+        self.magico=magico
+        self.edad=edad
+harrrypoter=Personaje("humano","true","17")
+print(f"mi persoanje es Harrypoter,{Personaje.real}, de especie {harrrypoter.especie},tiene magia)
+
+//clase 2
+class Dinosaurios:
+    def __init__(self,nombre):
+        self.nombre = nombre
+
+dino1=Dinosaurios("velociraptor")
+dino2=Dinosaurios("tiranosauriorex")
+dino3=Dinosaurios("braquiosaurio")
+print(f"los dinosaurios son {dino1.nombre},{dino2.nombre},{dino3.nombre}")
+
+//clase 3
+class PlataformaStreaming:
+    def __init__(self,nombre):
+        self.nombre = nombre
+
+plata1=PlataformaStreaming("netflix")
+plata2=PlataformaStreaming("hbo_max")
+plata3=PlataformaStreaming("amazon_prime_video")
+print(f"las plataformas que hay son {plata1.nombre},{plata2.nombre},{plata3.nombre}")
+
+//practica con atributos 1
+class Casa():
+    pisos=True
+
+    def __init__(self, color,canridad_de_pisos ):
+        self.color = color
+        self.cantidad_de_pisos = canridad_de_pisos
+
+micasa = Casa ("blanca","4")
+
+print(f"Mi casa es {micasa.color} y tiene {micasa.cantidad_de_pisos}pisos")
+
+//clase atributos 2
+class Cubo():
+    caras=6
+
+    def __init__(self, color ):
+        self.color = color
+
+micubo = Cubo ("rojo")
+
+print(f"Mi cubo es {micubo.color} y tiene {Cubo.caras} caras")
+
+//clase atributos 3
+class Personaje():
+    real= False
+
+    def __init__(self,especie,magico,edad):
+        self.especie=especie
+        self.magico=magico
+        self.edad=edad
+harrrypoter=Personaje("humana","true","17")
+print(f"mi persoanje es Harrypoter, de especie {harrrypoter.especie},tiene magia {harrrypoter.magico} y de {harrrypoter.edad} años de edad")
+
+// practica metodos 1
+class Perro():
+
+    def __init__(self, especie):
+        self.especie = especie
+
+    def ladrar(self):
+        print('guau')
+
+mi_perro = Perro("caniche")
+
+print(f"Mi perro es un {mi_perro.especie} y hace:")
+
+mi_perro.ladrar()
+
+//practica de metodos 2
+class Mago():
+
+    def __init__(self, nombre):
+        self.nombre=nombre
+
+    def hechizo(self):
+        print('abracadabra')
+
+Merlin=Mago("Merlin")
+
+print(f"Mi mago se llama {Merlin.nombre} y hace:")
+
+Merlin.hechizo()
+
+//practica de metodos 3
+class Alarma():
+
+    def __init__(self, color):
+        self.color=color
+
+
+    def postergar(self, minutos):
+        print(f"La alarma {self.color} se ha postergado {minutos} minutos")
+
+
+alarma_= Alarma("roja")
+alarma_.postergar(5)
+
